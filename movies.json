@@ -1,0 +1,30 @@
+[
+     {
+          "id": 2,
+          "title": "Baahubali 2",
+          "year": 2017,
+          "imdb_rating": 8.2,
+          "collections": "1800 Crores"
+     },
+     {
+          "id": 3,
+          "title": "Salaar",
+          "year": 2023,
+          "imdb_rating": 6.6,
+          "collections": "715 Crores"
+     },
+     {
+          "id": 5,
+          "title": "Billa",
+          "year": 2009,
+          "imdb_rating": 6.2,
+          "collections": "26 Crores"
+     },
+     {
+          "id": 1,
+          "title": "Darling",
+          "year": 2010,
+          "imdb_rating": 7.4,
+          "collections": "36 Crores"
+     }
+]
